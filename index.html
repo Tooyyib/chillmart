@@ -1466,7 +1466,7 @@
           alert("Please select your area or type your exact street first");
           return;
         }
-        var paystackKey = "pk_live_YOUR_PAYSTACK_KEY";
+        var paystackKey = "pk_live_3bf6076326931cf35cda04f2c91a8daea61794f1";
         if (paystackKey.indexOf("YOUR_PAYSTACK_KEY") > -1) {
           alert(
             "Card not active yet. Use Transfer to 6593488912. Total: N" +
@@ -1481,7 +1481,7 @@
         }
         var handler = PaystackPop.setup({
           key: paystackKey,
-          email: "customer@chargechill.com",
+          email: (document.getElementById("custEmail") && document.getElementById("custEmail").value.trim()) || "chargechill8@gmail.com",
           amount: total * 100,
           currency: "NGN",
           ref: "CHILL" + Date.now(),
